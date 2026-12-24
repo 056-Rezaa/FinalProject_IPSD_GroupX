@@ -1,0 +1,19 @@
+====================================================================
+Final Project IPSD — Source Code & Cloud Deployment Links
+Group: Group X
+Anggota:
+  1. Arifa Satya Wicaksana (L200240029) - Role 1 (Ingestion & Time-Window Engineer)
+  2. Ahmad Jordan Firdausi (L200240053) - Role 2 (Spark & Warehouse Engineer)
+  3. Reza Dimas Putra      (L200240056) - Role 3 (Dashboard & Cloud Deployment Engineer / Repo Owner)
+  * Seluruh anggota berkontribusi pada Role 4 (Architecture, QA & Reporting)
+====================================================================
+
+1. Public GitHub Repository (berisi app.py, requirements.txt, src/, sql/, tests/, docs/, README.md):
+   https://github.com/056-Rezaa/FinalProject_IPSD_GroupX
+
+2. Live Streamlit Community Cloud Dashboard URL:
+   https://[ISI-NAMA-APP-SETELAH-DEPLOY].streamlit.app
+
+3. Time Window UTC yang Di-ingest:
+   Start UTC : 2026-12-01T00:00:00Z
+   End UTC   : 2026-12-12T23:59:59Z
