@@ -102,4 +102,4 @@ Berbeda dari demo pengantar yang hanya mengambil snapshot tetap `limit=200`, pla
 ## 5. Tautan Deployment
 
 - **GitHub Repository:** https://github.com/056-Rezaa/FinalProject_IPSD_GroupX
-- **Live Streamlit Cloud Dashboard:** `[ISI URL STREAMLIT COMMUNITY CLOUD SETELAH DEPLOY]`
+- **Live Streamlit Cloud Dashboard:** https://final-earthquake.streamlit.app
