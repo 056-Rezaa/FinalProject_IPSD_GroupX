@@ -178,7 +178,7 @@ def apply_quality_gates(spark, records: list, window_start_iso: str, window_end_
 def enrich_features(df_valid, run_id: str):
     """Feature engineering multidimensi menggunakan native Spark SQL expressions."""
     region_map_expr = F.create_map([F.lit(x) for x in chain(*REGION_NORMALIZATION_MAP.items())])
-    place_clean = F.coalesce(F.nullif(F.trim(F.col("place")), ""), F.lit("Unknown"))
+    place_clean = F.coalesce(F.nullif(F.trim(F.col("place")), F.lit("")), F.lit("Unknown"))
     raw_tail = F.when(
         F.instr(place_clean, ",") > 0,
         F.trim(F.element_at(F.split(place_clean, ","), -1)),
