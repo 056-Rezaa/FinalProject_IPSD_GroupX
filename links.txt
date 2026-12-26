@@ -12,7 +12,7 @@ Anggota:
    https://github.com/056-Rezaa/FinalProject_IPSD_GroupX
 
 2. Live Streamlit Community Cloud Dashboard URL:
-   https://[ISI-NAMA-APP-SETELAH-DEPLOY].streamlit.app
+   https://final-earthquake.streamlit.app
 
 3. Time Window UTC yang Di-ingest:
    Start UTC : 2026-12-01T00:00:00Z
